@@ -1,7 +1,7 @@
 # TriVerify run report
 
 - Target: `https://github.com/pallets/click` @ `8.5.1` (`cf19179e8e2fd54c601378cec9e0d21bb12b6fb1`)
-- Generated: 2026-12-08T07:38:06Z · provider `replay` · model `claude-opus-5-5`
+- Generated: 2026-12-08T08:05:30Z · provider `replay` · model `claude-opus-5-5`
 - Harbor: 0.25.0
 - Baseline: 2459 tests collected, 2410 pass-to-pass (stable across 2 runs)
 

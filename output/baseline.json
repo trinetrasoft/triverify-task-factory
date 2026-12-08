@@ -2414,8 +2414,8 @@
  "collected": 2459,
  "runs": 2,
  "durations_sec": [
-  9.12,
-  7.82
+  8.14,
+  7.11
  ],
  "runner": "docker",
  "image": "triverify/click-env:cf19179e8e2f"
