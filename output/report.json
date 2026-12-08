@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-25T13:18:09Z",
+  "generated_at": "2026-12-08T07:38:06Z",
   "target": {
     "repo": "https://github.com/pallets/click",
     "ref": "8.5.1",
@@ -2424,8 +2424,8 @@
     "collected": 2459,
     "runs": 2,
     "durations_sec": [
-      7.87,
-      7.24
+      9.12,
+      7.82
     ],
     "runner": "docker",
     "image": "triverify/click-env:cf19179e8e2f"
@@ -2567,21 +2567,21 @@
         "oracle": [
           {
             "reward": 1.0,
-            "seconds": 7.3,
+            "seconds": 7.71,
             "regressions": [],
             "features_failed": [],
             "log_tail": ""
           },
           {
             "reward": 1.0,
-            "seconds": 7.24,
+            "seconds": 7.68,
             "regressions": [],
             "features_failed": [],
             "log_tail": ""
           },
           {
             "reward": 1.0,
-            "seconds": 7.17,
+            "seconds": 7.95,
             "regressions": [],
             "features_failed": [],
             "log_tail": ""
@@ -2589,7 +2589,7 @@
         ],
         "nop": {
           "reward": 0.0,
-          "seconds": 7.56,
+          "seconds": 7.94,
           "regressions": [],
           "features_passing_at_base": []
         },
@@ -2716,7 +2716,7 @@
           "option"
         ],
         "passed": true,
-        "seconds": 40.4,
+        "seconds": 43.1,
         "round": 0
       },
       "harbor": {
@@ -2730,7 +2730,7 @@
           "agent": "nop",
           "command": "harbor run -p /home/runner/work/triverify-task-factory/triverify-task-factory/output/tasks/bytesize-param-type -a nop -k 1 -o /home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbor-jobs/bytesize-param-type-nop --no-delete -y",
           "exit_code": 0,
-          "seconds": 38.0,
+          "seconds": 39.8,
           "reward": 0.0,
           "expected": 0.0,
           "ok": true,
@@ -2758,7 +2758,7 @@
             "n_pass_to_pass": 2410,
             "pytest_exit_code": 1
           },
-          "stdout_tail": "Tip: There are many benchmarks available in Harbor's registry.\nRun `harbor datasets list` to see all available datasets.\n\n  1/1 Mean: 0.000 \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 0:00:33 0:00:00\nadhoc \u2022 nop\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 0.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 0.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 33s\nResults written to \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/bytesize-param-type-nop/2026-11-25__13-11-58/result.json\nInspect results by running `harbor view \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/bytesize-param-type-nop`\nShare results by running `harbor upload \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/bytesize-param-type-nop/2026-11-25__13-11-58`\n\n",
+          "stdout_tail": "Tip: There are many benchmarks available in Harbor's registry.\nRun `harbor datasets list` to see all available datasets.\n\n  1/1 Mean: 0.000 \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 0:00:35 0:00:00\nadhoc \u2022 nop\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 0.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 0.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 35s\nResults written to \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/bytesize-param-type-nop/2026-12-08__07-31-33/result.json\nInspect results by running `harbor view \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/bytesize-param-type-nop`\nShare results by running `harbor upload \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/bytesize-param-type-nop/2026-12-08__07-31-33`\n\n",
           "stderr_tail": ""
         },
         "oracle": {
@@ -2766,7 +2766,7 @@
           "agent": "oracle",
           "command": "harbor run -p /home/runner/work/triverify-task-factory/triverify-task-factory/output/tasks/bytesize-param-type -a oracle -k 1 -o /home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbor-jobs/bytesize-param-type-oracle --no-delete -y",
           "exit_code": 0,
-          "seconds": 36.8,
+          "seconds": 39.2,
           "reward": 1.0,
           "expected": 1.0,
           "ok": true,
@@ -2794,7 +2794,7 @@
             "n_pass_to_pass": 2410,
             "pytest_exit_code": 1
           },
-          "stdout_tail": "  1/1 Mean: 1.000 \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 0:00:32 0:00:00\nadhoc \u2022 oracle\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 1.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 1.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 32s\nResults written to \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/bytesize-param-type-oracle/2026-11-25__13-12-36/result.json\nInspect results by running `harbor view \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/bytesize-param-type-oracle`\nShare results by running `harbor upload \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/bytesize-param-type-oracle/2026-11-25__13-12-36`\n\n",
+          "stdout_tail": "  1/1 Mean: 1.000 \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 0:00:34 0:00:00\nadhoc \u2022 oracle\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 1.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 1.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 34s\nResults written to \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/bytesize-param-type-oracle/2026-12-08__07-32-13/result.json\nInspect results by running `harbor view \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/bytesize-param-type-oracle`\nShare results by running `harbor upload \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/bytesize-param-type-oracle/2026-12-08__07-32-13`\n\n",
           "stderr_tail": ""
         }
       },
@@ -2843,21 +2843,21 @@
         "oracle": [
           {
             "reward": 1.0,
-            "seconds": 7.22,
+            "seconds": 7.77,
             "regressions": [],
             "features_failed": [],
             "log_tail": ""
           },
           {
             "reward": 1.0,
-            "seconds": 7.24,
+            "seconds": 7.72,
             "regressions": [],
             "features_failed": [],
             "log_tail": ""
           },
           {
             "reward": 1.0,
-            "seconds": 7.18,
+            "seconds": 8.04,
             "regressions": [],
             "features_failed": [],
             "log_tail": ""
@@ -2865,7 +2865,7 @@
         ],
         "nop": {
           "reward": 0.0,
-          "seconds": 7.5,
+          "seconds": 8.11,
           "regressions": [],
           "features_passing_at_base": []
         },
@@ -3084,7 +3084,7 @@
           "option"
         ],
         "passed": true,
-        "seconds": 43.0,
+        "seconds": 47.9,
         "round": 0
       },
       "harbor": {
@@ -3098,7 +3098,7 @@
           "agent": "nop",
           "command": "harbor run -p /home/runner/work/triverify-task-factory/triverify-task-factory/output/tasks/choice-unique-prefix-matching -a nop -k 1 -o /home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbor-jobs/choice-unique-prefix-matching-nop --no-delete -y",
           "exit_code": 0,
-          "seconds": 36.5,
+          "seconds": 38.1,
           "reward": 0.0,
           "expected": 0.0,
           "ok": true,
@@ -3125,7 +3125,7 @@
             "n_pass_to_pass": 2410,
             "pytest_exit_code": 1
           },
-          "stdout_tail": "  1/1 Mean: 0.000 \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 0:00:32 0:00:00\nadhoc \u2022 nop\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 0.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 0.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 32s\nResults written to \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/choice-unique-prefix-matching-nop/2026-11-25__13-13-14/result.json\nInspect results by running `harbor view \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/choice-unique-prefix-matching-nop`\nShare results by running `harbor upload \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/choice-unique-prefix-matching-nop/2026-11-25__13-13-14`\n\n",
+          "stdout_tail": "  1/1 Mean: 0.000 \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 0:00:33 0:00:00\nadhoc \u2022 nop\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 0.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 0.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 33s\nResults written to \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/choice-unique-prefix-matching-nop/2026-12-08__07-32-53/result.json\nInspect results by running `harbor view \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/choice-unique-prefix-matching-nop`\nShare results by running `harbor upload \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/choice-unique-prefix-matching-nop/2026-12-08__07-32-53`\n\n",
           "stderr_tail": ""
         },
         "oracle": {
@@ -3133,7 +3133,7 @@
           "agent": "oracle",
           "command": "harbor run -p /home/runner/work/triverify-task-factory/triverify-task-factory/output/tasks/choice-unique-prefix-matching -a oracle -k 1 -o /home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbor-jobs/choice-unique-prefix-matching-oracle --no-delete -y",
           "exit_code": 0,
-          "seconds": 36.8,
+          "seconds": 39.8,
           "reward": 1.0,
           "expected": 1.0,
           "ok": true,
@@ -3160,7 +3160,7 @@
             "n_pass_to_pass": 2410,
             "pytest_exit_code": 1
           },
-          "stdout_tail": "  1/1 Mean: 1.000 \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 0:00:32 0:00:00\nadhoc \u2022 oracle\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 1.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 1.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 32s\nResults written to \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/choice-unique-prefix-matching-oracle/2026-11-25__13-13-50/result.json\nInspect results by running `harbor view \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/choice-unique-prefix-matching-oracle`\nShare results by running `harbor upload \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/choice-unique-prefix-matching-oracle/2026-11-25__13-13-50`\n\n",
+          "stdout_tail": "  1/1 Mean: 1.000 \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 0:00:35 0:00:00\nadhoc \u2022 oracle\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 1.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 1.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 35s\nResults written to \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/choice-unique-prefix-matching-oracle/2026-12-08__07-33-31/result.json\nInspect results by running `harbor view \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/choice-unique-prefix-matching-oracle`\nShare results by running `harbor upload \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/choice-unique-prefix-matching-oracle/2026-12-08__07-33-31`\n\n",
           "stderr_tail": ""
         }
       },
@@ -3210,21 +3210,21 @@
         "oracle": [
           {
             "reward": 1.0,
-            "seconds": 7.19,
+            "seconds": 7.66,
             "regressions": [],
             "features_failed": [],
             "log_tail": ""
           },
           {
             "reward": 1.0,
-            "seconds": 7.37,
+            "seconds": 7.99,
             "regressions": [],
             "features_failed": [],
             "log_tail": ""
           },
           {
             "reward": 1.0,
-            "seconds": 7.28,
+            "seconds": 8.08,
             "regressions": [],
             "features_failed": [],
             "log_tail": ""
@@ -3232,7 +3232,7 @@
         ],
         "nop": {
           "reward": 0.0,
-          "seconds": 7.96,
+          "seconds": 8.33,
           "regressions": [],
           "features_passing_at_base": []
         },
@@ -3453,7 +3453,7 @@
           "pass_context"
         ],
         "passed": true,
-        "seconds": 51.7,
+        "seconds": 55.0,
         "round": 0
       },
       "harbor": {
@@ -3467,7 +3467,7 @@
           "agent": "nop",
           "command": "harbor run -p /home/runner/work/triverify-task-factory/triverify-task-factory/output/tasks/group-command-aliases -a nop -k 1 -o /home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbor-jobs/group-command-aliases-nop --no-delete -y",
           "exit_code": 0,
-          "seconds": 36.7,
+          "seconds": 40.0,
           "reward": 0.0,
           "expected": 0.0,
           "ok": true,
@@ -3495,7 +3495,7 @@
             "n_pass_to_pass": 2410,
             "pytest_exit_code": 1
           },
-          "stdout_tail": "  1/1 Mean: 0.000 \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 0:00:32 0:00:00\nadhoc \u2022 nop\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 0.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 0.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 32s\nResults written to \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/group-command-aliases-nop/2026-11-25__13-14-28/result.json\nInspect results by running `harbor view \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/group-command-aliases-nop`\nShare results by running `harbor upload \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/group-command-aliases-nop/2026-11-25__13-14-28`\n\n",
+          "stdout_tail": "  1/1 Mean: 0.000 \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 0:00:35 0:00:00\nadhoc \u2022 nop\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 0.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 0.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 35s\nResults written to \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/group-command-aliases-nop/2026-12-08__07-34-11/result.json\nInspect results by running `harbor view \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/group-command-aliases-nop`\nShare results by running `harbor upload \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/group-command-aliases-nop/2026-12-08__07-34-11`\n\n",
           "stderr_tail": ""
         },
         "oracle": {
@@ -3503,7 +3503,7 @@
           "agent": "oracle",
           "command": "harbor run -p /home/runner/work/triverify-task-factory/triverify-task-factory/output/tasks/group-command-aliases -a oracle -k 1 -o /home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbor-jobs/group-command-aliases-oracle --no-delete -y",
           "exit_code": 0,
-          "seconds": 36.7,
+          "seconds": 38.5,
           "reward": 1.0,
           "expected": 1.0,
           "ok": true,
@@ -3531,7 +3531,7 @@
             "n_pass_to_pass": 2410,
             "pytest_exit_code": 1
           },
-          "stdout_tail": "  1/1 Mean: 1.000 \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 0:00:32 0:00:00\nadhoc \u2022 oracle\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 1.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 1.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 32s\nResults written to \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/group-command-aliases-oracle/2026-11-25__13-15-05/result.json\nInspect results by running `harbor view \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/group-command-aliases-oracle`\nShare results by running `harbor upload \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/group-command-aliases-oracle/2026-11-25__13-15-05`\n\n",
+          "stdout_tail": "  1/1 Mean: 1.000 \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 0:00:33 0:00:00\nadhoc \u2022 oracle\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 1.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 1.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 33s\nResults written to \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/group-command-aliases-oracle/2026-12-08__07-34-51/result.json\nInspect results by running `harbor view \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/group-command-aliases-oracle`\nShare results by running `harbor upload \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/group-command-aliases-oracle/2026-12-08__07-34-51`\n\n",
           "stderr_tail": ""
         }
       },
@@ -3581,21 +3581,21 @@
         "oracle": [
           {
             "reward": 1.0,
-            "seconds": 7.17,
+            "seconds": 7.67,
             "regressions": [],
             "features_failed": [],
             "log_tail": ""
           },
           {
             "reward": 1.0,
-            "seconds": 7.22,
+            "seconds": 7.82,
             "regressions": [],
             "features_failed": [],
             "log_tail": ""
           },
           {
             "reward": 1.0,
-            "seconds": 7.35,
+            "seconds": 7.76,
             "regressions": [],
             "features_failed": [],
             "log_tail": ""
@@ -3603,7 +3603,7 @@
         ],
         "nop": {
           "reward": 0.0,
-          "seconds": 7.37,
+          "seconds": 7.82,
           "regressions": [],
           "features_passing_at_base": []
         },
@@ -3828,7 +3828,7 @@
           "option"
         ],
         "passed": true,
-        "seconds": 47.4,
+        "seconds": 49.9,
         "round": 0
       },
       "harbor": {
@@ -3842,7 +3842,7 @@
           "agent": "nop",
           "command": "harbor run -p /home/runner/work/triverify-task-factory/triverify-task-factory/output/tasks/mutually-exclusive-options -a nop -k 1 -o /home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbor-jobs/mutually-exclusive-options-nop --no-delete -y",
           "exit_code": 0,
-          "seconds": 37.5,
+          "seconds": 38.6,
           "reward": 0.0,
           "expected": 0.0,
           "ok": true,
@@ -3870,7 +3870,7 @@
             "n_pass_to_pass": 2410,
             "pytest_exit_code": 1
           },
-          "stdout_tail": "  1/1 Mean: 0.000 \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 0:00:33 0:00:00\nadhoc \u2022 nop\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 0.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 0.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 33s\nResults written to \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/mutually-exclusive-options-nop/2026-11-25__13-15-42/result.json\nInspect results by running `harbor view \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/mutually-exclusive-options-nop`\nShare results by running `harbor upload \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/mutually-exclusive-options-nop/2026-11-25__13-15-42`\n\n",
+          "stdout_tail": "  1/1 Mean: 0.000 \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 0:00:34 0:00:00\nadhoc \u2022 nop\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 0.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 0.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 34s\nResults written to \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/mutually-exclusive-options-nop/2026-12-08__07-35-31/result.json\nInspect results by running `harbor view \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/mutually-exclusive-options-nop`\nShare results by running `harbor upload \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/mutually-exclusive-options-nop/2026-12-08__07-35-31`\n\n",
           "stderr_tail": ""
         },
         "oracle": {
@@ -3878,7 +3878,7 @@
           "agent": "oracle",
           "command": "harbor run -p /home/runner/work/triverify-task-factory/triverify-task-factory/output/tasks/mutually-exclusive-options -a oracle -k 1 -o /home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbor-jobs/mutually-exclusive-options-oracle --no-delete -y",
           "exit_code": 0,
-          "seconds": 36.9,
+          "seconds": 39.1,
           "reward": 1.0,
           "expected": 1.0,
           "ok": true,
@@ -3906,7 +3906,7 @@
             "n_pass_to_pass": 2410,
             "pytest_exit_code": 1
           },
-          "stdout_tail": "  1/1 Mean: 1.000 \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 0:00:32 0:00:00\nadhoc \u2022 oracle\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 1.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 1.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 32s\nResults written to \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/mutually-exclusive-options-oracle/2026-11-25__13-16-20/result.json\nInspect results by running `harbor view \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/mutually-exclusive-options-oracle`\nShare results by running `harbor upload \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/mutually-exclusive-options-oracle/2026-11-25__13-16-20`\n\n",
+          "stdout_tail": "  1/1 Mean: 1.000 \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 0:00:34 0:00:00\nadhoc \u2022 oracle\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 1.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 1.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 34s\nResults written to \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/mutually-exclusive-options-oracle/2026-12-08__07-36-09/result.json\nInspect results by running `harbor view \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/mutually-exclusive-options-oracle`\nShare results by running `harbor upload \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/mutually-exclusive-options-oracle/2026-12-08__07-36-09`\n\n",
           "stderr_tail": ""
         }
       },
@@ -3954,21 +3954,21 @@
         "oracle": [
           {
             "reward": 1.0,
-            "seconds": 7.3,
+            "seconds": 7.9,
             "regressions": [],
             "features_failed": [],
             "log_tail": ""
           },
           {
             "reward": 1.0,
-            "seconds": 7.27,
+            "seconds": 8.21,
             "regressions": [],
             "features_failed": [],
             "log_tail": ""
           },
           {
             "reward": 1.0,
-            "seconds": 7.38,
+            "seconds": 7.64,
             "regressions": [],
             "features_failed": [],
             "log_tail": ""
@@ -3976,7 +3976,7 @@
         ],
         "nop": {
           "reward": 0.0,
-          "seconds": 7.61,
+          "seconds": 8.26,
           "regressions": [],
           "features_passing_at_base": []
         },
@@ -4115,7 +4115,7 @@
           "option"
         ],
         "passed": true,
-        "seconds": 38.5,
+        "seconds": 41.9,
         "round": 0
       },
       "harbor": {
@@ -4129,7 +4129,7 @@
           "agent": "nop",
           "command": "harbor run -p /home/runner/work/triverify-task-factory/triverify-task-factory/output/tasks/option-help-sections -a nop -k 1 -o /home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbor-jobs/option-help-sections-nop --no-delete -y",
           "exit_code": 0,
-          "seconds": 36.4,
+          "seconds": 38.7,
           "reward": 0.0,
           "expected": 0.0,
           "ok": true,
@@ -4155,7 +4155,7 @@
             "n_pass_to_pass": 2410,
             "pytest_exit_code": 1
           },
-          "stdout_tail": "  1/1 Mean: 0.000 \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 0:00:32 0:00:00\nadhoc \u2022 nop\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 0.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 0.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 32s\nResults written to \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/option-help-sections-nop/2026-11-25__13-16-57/result.json\nInspect results by running `harbor view \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/option-help-sections-nop`\nShare results by running `harbor upload \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/option-help-sections-nop/2026-11-25__13-16-57`\n\n",
+          "stdout_tail": "  1/1 Mean: 0.000 \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 0:00:33 0:00:00\nadhoc \u2022 nop\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 0.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 0.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 33s\nResults written to \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/option-help-sections-nop/2026-12-08__07-36-49/result.json\nInspect results by running `harbor view \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/option-help-sections-nop`\nShare results by running `harbor upload \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/option-help-sections-nop/2026-12-08__07-36-49`\n\n",
           "stderr_tail": ""
         },
         "oracle": {
@@ -4163,7 +4163,7 @@
           "agent": "oracle",
           "command": "harbor run -p /home/runner/work/triverify-task-factory/triverify-task-factory/output/tasks/option-help-sections -a oracle -k 1 -o /home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbor-jobs/option-help-sections-oracle --no-delete -y",
           "exit_code": 0,
-          "seconds": 36.5,
+          "seconds": 38.7,
           "reward": 1.0,
           "expected": 1.0,
           "ok": true,
@@ -4189,7 +4189,7 @@
             "n_pass_to_pass": 2410,
             "pytest_exit_code": 1
           },
-          "stdout_tail": "  1/1 Mean: 1.000 \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 0:00:32 0:00:00\nadhoc \u2022 oracle\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 1.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 1.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 32s\nResults written to \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/option-help-sections-oracle/2026-11-25__13-17-34/result.json\nInspect results by running `harbor view \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/option-help-sections-oracle`\nShare results by running `harbor upload \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/option-help-sections-oracle/2026-11-25__13-17-34`\n\n",
+          "stdout_tail": "  1/1 Mean: 1.000 \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 0:00:34 0:00:00\nadhoc \u2022 oracle\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 1.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 1.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 34s\nResults written to \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/option-help-sections-oracle/2026-12-08__07-37-28/result.json\nInspect results by running `harbor view \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/option-help-sections-oracle`\nShare results by running `harbor upload \n/home/runner/work/triverify-task-factory/triverify-task-factory/.triverify/harbo\nr-jobs/option-help-sections-oracle/2026-12-08__07-37-28`\n\n",
           "stderr_tail": ""
         }
       },

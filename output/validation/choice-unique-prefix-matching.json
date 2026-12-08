@@ -29,21 +29,21 @@
   "oracle": [
     {
       "reward": 1.0,
-      "seconds": 7.22,
+      "seconds": 7.77,
       "regressions": [],
       "features_failed": [],
       "log_tail": ""
     },
     {
       "reward": 1.0,
-      "seconds": 7.24,
+      "seconds": 7.72,
       "regressions": [],
       "features_failed": [],
       "log_tail": ""
     },
     {
       "reward": 1.0,
-      "seconds": 7.18,
+      "seconds": 8.04,
       "regressions": [],
       "features_failed": [],
       "log_tail": ""
@@ -51,7 +51,7 @@
   ],
   "nop": {
     "reward": 0.0,
-    "seconds": 7.5,
+    "seconds": 8.11,
     "regressions": [],
     "features_passing_at_base": []
   },
@@ -270,6 +270,6 @@
     "option"
   ],
   "passed": true,
-  "seconds": 43.0,
+  "seconds": 47.9,
   "round": 0
 }
