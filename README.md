@@ -8,7 +8,29 @@ Innodata AI Hackathon · Track 1: Coding Task Factory · Team <b>Trinetra Soft</
 <a href="https://github.com/trinetrasoft/triverify-task-factory/actions/workflows/factory.yml"><img src="https://github.com/trinetrasoft/triverify-task-factory/actions/workflows/factory.yml/badge.svg" alt="factory"></a>
 </p>
 
+<p align="center">
+<a href="https://trinetrasoft.github.io/triverify-task-factory/"><b>▶ Live prototype (TriVerify Console)</b></a> ·
+<a href="docs/media/TriVerify_Console_demo.mp4"><b>Narrated demo video (2 min)</b></a> ·
+<a href="docs/media/TrinetraSoft_TriVerify_Innodata.pdf">Submission deck</a>
+</p>
+
 ---
+
+## Live prototype: TriVerify Console
+
+**https://trinetrasoft.github.io/triverify-task-factory/** (GitHub Pages, built from `output/` by `scripts/build_site.py`)
+
+The console shows the latest factory run: every generated task with its instruction, hidden tests, reference patch, all seven gates, the three-eye verification, the mutation map, the Harbor `nop` / `oracle` runs, the variation analysis between tasks, and live factory-run status from GitHub Actions.
+
+It has **role-based access control** with three demo users:
+
+| Role | Can do |
+|---|---|
+| **Viewer** (stakeholder / evaluator) | Dashboard, results, task instructions, variation analysis, factory runs. Hidden tests and solutions are locked. |
+| **Reviewer** (QA engineer) | Everything a Viewer can, plus hidden tests, reference patches, the mutation map and Harbor logs. Approves or flags tasks with a note. |
+| **Admin** (platform owner) | Everything, plus starting factory runs in GitHub Actions, exporting task packages, managing users and roles (permission matrix), and the audit log. |
+
+Every sign-in, approval, denied access and role change is written to an audit log. In this prototype the roles are enforced in the browser with sample users; a production deployment would add GitHub SSO and server-side permission checks. Demo video: [`docs/media/TriVerify_Console_demo.mp4`](docs/media/TriVerify_Console_demo.mp4).
 
 ## Results (target `pallets/click` 8.5.1 @ `cf19179e8e2f`)
 
@@ -77,7 +99,8 @@ To point the factory at another Python repository, write a new `configs/<repo>.t
 | `output/` | report.json / REPORT.md / report.html, per-task validation, Harbor results, run log |
 | `docs/TECHNICAL.md` | technical explanation |
 | `docs/VALIDATION.md` | validation evidence, surviving-mutant review, manual fixes |
-| `docs/media/` | submission deck (PDF) and demo video |
+| `docs/media/` | submission deck (PDF), pipeline demo video, narrated console demo video |
+| `scripts/build_site.py`, `scripts/site_template.html` | the live prototype console (RBAC) deployed to GitHub Pages |
 | `.github/workflows/factory.yml` | CI: unit tests, then the whole factory and Harbor matrix in Docker |
 
 ## Models and tools
