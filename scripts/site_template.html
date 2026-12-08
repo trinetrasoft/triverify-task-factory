@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TriVerify Task Factory · Live prototype · Trinetra Soft</title>
+<meta name="description" content="TriVerify turns a real codebase into triple-verified Harbor tasks for benchmarking AI coding agents. Innodata AI Hackathon 2026, Track 1.">
+<style>
+:root{--bg:#0b0f17;--panel:#111827;--panel2:#0f1522;--line:#1f2a3c;--ink:#e6edf7;--mute:#8b98ad;--acc:#f59e0b;--ok:#22c55e;--bad:#ef4444;--blue:#60a5fa;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+header{border-bottom:1px solid var(--line);background:rgba(11,15,23,.9);position:sticky;top:0;z-index:5;backdrop-filter:blur(6px)}
+.bar{display:flex;align-items:center;gap:14px;height:60px}.bar img{height:30px}.brand{font-weight:700;letter-spacing:.2px}.brand small{color:var(--mute);font-weight:500;margin-left:8px}
+.bar .sp{flex:1}.pill{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:13px;color:var(--mute);background:var(--panel2)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--mute)}.dot.ok{background:var(--ok)}.dot.bad{background:var(--bad)}.dot.run{background:var(--acc);animation:p 1s infinite}@keyframes p{50%{opacity:.3}}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:9px;padding:9px 15px;font-weight:600;font-size:14px;border:1px solid var(--line);color:var(--ink);background:var(--panel)}.btn:hover{text-decoration:none;border-color:#33425c}.btn.pri{background:var(--acc);color:#111;border-color:var(--acc)}
+.hero{padding:46px 0 26px}.eyebrow{color:var(--acc);font-weight:700;font-size:12.5px;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:38px;line-height:1.15;margin:10px 0 12px;letter-spacing:-.5px}h1 em{font-style:normal;color:var(--acc)}
+.lede{color:#c3cede;max-width:780px;font-size:16.5px}.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:30px 0 8px}.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}.stat b{display:block;font-size:26px;letter-spacing:-.5px}.stat span{color:var(--mute);font-size:13px}
+h2{font-size:22px;margin:42px 0 6px;letter-spacing:-.2px}.sub{color:var(--mute);margin:0 0 16px}
+.eyes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.eye{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}.eye h3{margin:0 0 6px;font-size:15px}.eye .n{font-family:var(--mono);color:var(--acc);font-size:12px}.eye p{margin:0;color:#c3cede;font-size:14px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 0;font-family:var(--mono);font-size:12.5px}.flow span{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:6px 10px}.flow i{color:var(--mute);font-style:normal}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);font-size:14px}th{color:var(--mute);font-weight:600;font-size:12.5px;text-transform:uppercase;letter-spacing:.6px;background:var(--panel2)}
+tr.row{cursor:pointer}tr.row:hover td{background:#152036}tr.sel td{background:#18253d}
+.mono{font-family:var(--mono);font-size:13px}.ok{color:var(--ok)}.bad{color:var(--bad)}.mute{color:var(--mute)}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:6px;padding:1px 7px;font-size:12px;color:#c3cede;background:var(--panel2)}
+.detail{margin-top:16px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.dh{padding:16px 18px;border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:center;flex-wrap:wrap}.dh h3{margin:0;font-size:18px}
+.tabs{display:flex;gap:2px;padding:0 10px;border-bottom:1px solid var(--line);overflow-x:auto}.tab{padding:11px 13px;color:var(--mute);cursor:pointer;border-bottom:2px solid transparent;white-space:nowrap;font-size:14px}.tab.on{color:var(--ink);border-color:var(--acc)}
+.pane{padding:16px 18px}pre{margin:0;background:#0a0e15;border:1px solid var(--line);border-radius:10px;padding:14px;overflow:auto;max-height:520px;font:12.5px/1.5 var(--mono);color:#d6deeb;white-space:pre}
+pre.wrapx{white-space:pre-wrap}.add{color:#7ee787}.del{color:#ff7b72}.hunk{color:#79c0ff}
+.gates{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px;margin-bottom:14px}.gate{background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:9px 11px;font-size:13.5px}.gate b{margin-right:6px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.card{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:13px}.card h4{margin:0 0 8px;font-size:14px}
+.mut{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-bottom:1px dashed var(--line);font-size:13.5px}.mut:last-child{border:0}
+.heat td{text-align:center;font-family:var(--mono);font-size:12.5px}.heat th{text-align:center}
+.run{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.runs{margin-top:12px}.runs div{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:13.5px;align-items:center}
+footer{margin:56px 0 30px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+@media(max-width:860px){.stats{grid-template-columns:repeat(2,1fr)}.eyes,.grid2{grid-template-columns:1fr}h1{font-size:29px}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <img src="trinetra-logo.png" alt="Trinetra Soft" onerror="this.remove()">
+  <div class="brand">TriVerify Task Factory<small>Innodata AI Hackathon 2026 · Track 1</small></div>
+  <div class="sp"></div>
+  <span class="pill" id="ci"><span class="dot"></span>checking factory status…</span>
+  <a class="btn" href="https://github.com/trinetrasoft/triverify-task-factory" target="_blank" rel="noopener">GitHub</a>
+</div></header>
+
+<main class="wrap">
+<section class="hero">
+  <div class="eyebrow">Live prototype · Team Trinetra Soft</div>
+  <h1>Real codebase in. <em>Triple-verified</em> Harbor tasks out.</h1>
+  <p class="lede">TriVerify pins a real repository, proposes features along distinct axes, writes each task (instruction, hidden tests, reference patch, container), and ships it only if <b>three independent checks</b> agree. This page shows the latest factory run, generated and verified in GitHub Actions, and lets you start a new run.</p>
+  <div class="cta">
+    <a class="btn pri" href="#tasks">Explore the generated tasks</a>
+    <a class="btn" href="#run">Run the factory now</a>
+    <a class="btn" href="https://github.com/trinetrasoft/triverify-task-factory/tree/main/output/tasks" target="_blank" rel="noopener">Download task packages</a>
+  </div>
+  <div class="stats" id="stats"></div>
+</section>
+
+<h2>Three eyes on every task</h2>
+<p class="sub">The name comes from <i>Trinetra</i>, “three eyes”. A task is only shipped if all three agree, plus the static gates.</p>
+<div class="eyes">
+  <div class="eye"><div class="n">EYE 1 · NOP</div><h3>Untouched repo scores 0.0</h3><p>Every feature test fails on the base commit, and all pass-to-pass regression tests still pass. This proves the task is real work.</p></div>
+  <div class="eye"><div class="n">EYE 2 · ORACLE ×3</div><h3>Reference patch scores 1.0, three times</h3><p>The reference solution passes all hidden tests in three separate runs with no regressions, so the tests are not flaky.</p></div>
+  <div class="eye"><div class="n">EYE 3 · MUTANT</div><h3>Tests kill ≥ 70% of mutants</h3><p>Only the lines the patch adds are mutated (12 AST operators). The tests must catch them, which proves they check behaviour, not just that something exists.</p></div>
+</div>
+<div class="flow"><span>① pin &amp; AST map</span><i>→</i><span>② propose (distinct axes)</span><i>→</i><span>③ author</span><i>→</i><span>④ NOP · ORACLE×3 · MUTANT + static gates</span><i>→</i><span>⑤ repair loop (≤2)</span><i>→</i><span>⑥ diversity gate</span><i>→</i><span>⑦ harbor lint + harbor run</span></div>
+
+<h2 id="tasks">Generated tasks</h2>
+<p class="sub" id="tgt"></p>
+<table><thead><tr><th>Task</th><th>Variation axis</th><th>F2P tests</th><th>NOP</th><th>ORACLE ×3</th><th>Mutation</th><th>Harbor nop / oracle</th><th>Gates</th></tr></thead><tbody id="tbody"></tbody></table>
+<div class="detail" id="detail"></div>
+
+<h2>Variation between tasks</h2>
+<p class="sub" id="divsub"></p>
+<div id="heat"></div>
+
+<h2 id="run">Run the factory</h2>
+<p class="sub">The whole pipeline runs in GitHub Actions: pin the baseline, generate, triple-verify, run <span class="mono">harbor lint</span> and <span class="mono">harbor run</span> with the nop and oracle agents, then commit the results back to <span class="mono">output/</span>, which this page reads.</p>
+<div class="card">
+  <div class="run">
+    <a class="btn pri" href="https://github.com/trinetrasoft/triverify-task-factory/actions/workflows/factory.yml" target="_blank" rel="noopener">▶ Open the factory workflow (Run workflow)</a>
+    <a class="btn" href="https://github.com/trinetrasoft/triverify-task-factory/blob/main/output/REPORT.md" target="_blank" rel="noopener">Full run report</a>
+    <a class="btn" href="https://github.com/trinetrasoft/triverify-task-factory/blob/main/docs/VALIDATION.md" target="_blank" rel="noopener">Validation evidence</a>
+  </div>
+  <div class="runs" id="runs"><div class="mute">Loading recent factory runs from GitHub…</div></div>
+  <h4 style="margin:16px 0 8px">Or run it locally</h4>
+<pre>git clone https://github.com/trinetrasoft/triverify-task-factory && cd triverify-task-factory
+pip install -e . "harbor==0.25.*"
+python -m triverify run --config configs/click.toml --provider replay --runner docker   # full pipeline, no API key needed
+# live generation: ANTHROPIC_API_KEY=... python -m triverify run --config configs/click.toml --provider anthropic --force
+harbor run -p output/tasks/bytesize-param-type -a oracle -k 1 -o jobs --no-delete -y   # expect 1.0
+harbor run -p output/tasks/bytesize-param-type -a nop    -k 1 -o jobs --no-delete -y   # expect 0.0</pre>
+</div>
+
+<footer>TriVerify Task Factory · Team Trinetra Soft · Innodata AI Hackathon 2026, Track 1 (Coding Task Factory). Data on this page comes from <a href="data.json">data.json</a>, built from the committed <span class="mono">output/</span> of the latest factory run. <span id="gen"></span></footer>
+</main>
+
+<script>
+const D=/*__DATA__*/null;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const tick=b=>b?'<span class="ok">✔</span>':'<span class="bad">✘</span>';
+const fmt=n=>typeof n==='number'?(Number.isInteger(n)?n.toFixed(1):n.toFixed(2)):'–';
+function stats(){
+  const T=D.tasks, f2p=T.reduce((a,t)=>a+t.f2p.length,0), mk=T.reduce((a,t)=>a+(t.mutation.killed||0),0), mt=T.reduce((a,t)=>a+(t.mutation.total||0),0);
+  const s=[[T.filter(t=>t.passed).length+'/'+T.length,'tasks passed every gate'],[f2p,'hidden feature tests'],[D.baseline.pass_to_pass,'regression tests guarded per task'],[Math.round(100*mk/mt)+'%','mutants killed ('+mk+'/'+mt+')'],[D.diversity.max_symbol_jaccard,'max code overlap between tasks']];
+  $('#stats').innerHTML=s.map(([b,l])=>`<div class="stat"><b>${b}</b><span>${l}</span></div>`).join('');
+  const tg=D.target; $('#tgt').innerHTML=`Target <a href="${tg.repo}" target="_blank" rel="noopener">${esc(tg.repo.replace('https://github.com/',''))}</a> @ <span class="mono">${esc(tg.ref)}</span> (<span class="mono">${esc(tg.base_commit.slice(0,12))}</span>) · Harbor ${esc(D.harbor_version)} · run ${esc(D.generated_at.replace('T',' ').replace('Z',' UTC'))}. Click a row to inspect the package.`;
+  $('#gen').textContent='Factory run: '+D.generated_at;
+}
+function table(){
+  $('#tbody').innerHTML=D.tasks.map((t,i)=>{const m=t.mutation;const o=t.oracle.map(x=>fmt(x.reward)).join(' / ');
+    return `<tr class="row" data-i="${i}"><td><b>${esc(t.id)}</b></td><td><span class="tag">${esc(t.axis)}</span></td><td>${t.f2p.length}</td><td class="mono">${fmt(t.nop.reward)}</td><td class="mono">${o}</td><td class="mono">${m.killed}/${m.total} = ${fmt(m.score)}</td><td class="mono">${fmt(t.harbor.nop)} / ${fmt(t.harbor.oracle)}</td><td>${tick(t.passed)}</td></tr>`}).join('');
+  document.querySelectorAll('tr.row').forEach(r=>r.onclick=()=>show(+r.dataset.i));
+}
+function diff(p){return p.split('\n').map(l=>{const e=esc(l);if(l.startsWith('+++')||l.startsWith('---'))return `<span class="mute">${e}</span>`;if(l.startsWith('@@'))return `<span class="hunk">${e}</span>`;if(l.startsWith('+'))return `<span class="add">${e}</span>`;if(l.startsWith('-'))return `<span class="del">${e}</span>`;return e}).join('\n')}
+let cur=0,curTab='overview';
+function show(i,tab){cur=i;curTab=tab||curTab;const t=D.tasks[i];
+  document.querySelectorAll('tr.row').forEach(r=>r.classList.toggle('sel',+r.dataset.i===i));
+  const tabs=[['overview','Verification'],['instruction','Instruction'],['tests','Hidden tests'],['patch','Reference patch'],['mutation','Mutation map'],['harbor','Harbor runs'],['package','Package files']];
+  let body='';
+  if(curTab==='overview'){
+    body=`<div class="gates">${Object.entries(t.gates).map(([k,v])=>`<div class="gate"><b>${tick(v)}</b><span class="mono">${esc(k)}</span></div>`).join('')}</div>
+    <div class="grid2"><div class="card"><h4>Eye 1 · NOP on the base commit</h4><div>Reward <b class="mono">${fmt(t.nop.reward)}</b> · ${t.nop.regressions.length} regressions · ${(t.nop.features_passing_at_base||[]).length} feature tests already passing</div></div>
+    <div class="card"><h4>Eye 2 · ORACLE ×3</h4>${t.oracle.map((o,k)=>`<div>Run ${k+1}: reward <b class="mono">${fmt(o.reward)}</b> · ${o.regressions.length} regressions · ${o.seconds}s</div>`).join('')}</div>
+    <div class="card"><h4>Eye 3 · MUTANT</h4><div>${t.mutation.killed}/${t.mutation.total} mutants killed = <b class="mono">${fmt(t.mutation.score)}</b> (threshold 0.70) · control run ${t.mutation.control_passed?'<span class="ok">clean</span>':'<span class="bad">failed</span>'}</div></div>
+    <div class="card"><h4>Footprint</h4><div class="mono" style="font-size:12.5px">${t.touched.map(esc).join('<br>')}</div><div class="mute" style="margin-top:6px">Verified in ${t.seconds}s · repair rounds used: ${t.round}</div></div></div>
+    <h4 style="margin:16px 0 8px">Fail-to-pass tests (${t.f2p.length})</h4><pre>${t.f2p.map(esc).join('\n')}</pre>`;
+  }else if(curTab==='instruction')body=`<pre class="wrapx">${esc(t.instruction)}</pre>`;
+  else if(curTab==='tests')body=`<pre>${esc(t.tests)}</pre>`;
+  else if(curTab==='patch')body=`<pre>${diff(t.patch)}</pre>`;
+  else if(curTab==='mutation')body=`<div class="card">${(t.mutation.mutants||[]).map(m=>`<div class="mut"><b>${m.killed?'<span class="ok">killed</span>':'<span class="bad">survived</span>'}</b><div><span class="mono">${esc(m.path)}:${m.line}</span> · <span class="tag">${esc(m.operator)}</span> ${esc(m.description)}${m.killed_by&&m.killed_by.length?`<div class="mute" style="font-size:12.5px">caught by ${m.killed_by.slice(0,3).map(esc).join(', ')}${m.killed_by.length>3?' +'+(m.killed_by.length-3):''}</div>`:''}</div></div>`).join('')}</div>`;
+  else if(curTab==='harbor')body=`<div class="gates"><div class="gate"><b>${tick(t.harbor.lint_exit===0&&t.harbor.lint_findings===0)}</b>harbor lint · ${t.harbor.lint_findings} findings</div><div class="gate"><b>${tick(t.harbor.nop===0)}</b>harbor run -a nop → ${fmt(t.harbor.nop)}</div><div class="gate"><b>${tick(t.harbor.oracle===1)}</b>harbor run -a oracle → ${fmt(t.harbor.oracle)}</div></div>
+    <h4 style="margin:6px 0 8px">$ ${esc(t.harbor.oracle_cmd)}</h4><pre>${esc(t.harbor.oracle_tail)}</pre><h4 style="margin:14px 0 8px">$ ${esc(t.harbor.nop_cmd)}</h4><pre>${esc(t.harbor.nop_tail)}</pre>`;
+  else if(curTab==='package')body=`<pre class="mono">output/tasks/${esc(t.id)}/
+├── instruction.md
+├── task.toml
+├── environment/Dockerfile
+├── solution/solve.sh, solution.patch
+└── tests/test.sh, grade.py, fail_to_pass.json, pass_to_pass.json, feature/*.py</pre>
+    <h4 style="margin:14px 0 8px">task.toml</h4><pre>${esc(t.task_toml)}</pre><h4 style="margin:14px 0 8px">environment/Dockerfile</h4><pre>${esc(t.dockerfile)}</pre><h4 style="margin:14px 0 8px">tests/test.sh</h4><pre>${esc(t.test_sh)}</pre>
+    <p><a href="https://github.com/${D.repo}/tree/main/output/tasks/${encodeURIComponent(t.id)}" target="_blank" rel="noopener">Open this package on GitHub →</a></p>`;
+  $('#detail').innerHTML=`<div class="dh"><h3>${esc(t.id)}</h3><span class="tag">${esc(t.axis)}</span>${t.difficulty?`<span class="tag">${esc(t.difficulty)}</span>`:''}<span class="sp"></span>${t.passed?'<span class="ok">✔ shipped: all gates passed</span>':'<span class="bad">rejected</span>'}</div>
+  <div class="tabs">${tabs.map(([k,l])=>`<div class="tab ${k===curTab?'on':''}" data-k="${k}">${l}</div>`).join('')}</div><div class="pane">${body}</div>`;
+  document.querySelectorAll('.tab').forEach(x=>x.onclick=()=>show(cur,x.dataset.k));
+}
+function heat(){const d=D.diversity,ids=D.tasks.map(t=>t.id);
+  $('#divsub').innerHTML=`Distinct axes ${tick(d.distinct_axes)} · max code-footprint Jaccard <b>${d.max_symbol_jaccard}</b> (limit ${d.thresholds.symbol_jaccard}) · max instruction cosine <b>${d.max_text_cosine}</b> (limit ${d.thresholds.text_cosine}). Each cell shows footprint / instruction similarity.`;
+  const get=(a,b)=>d.pairs.find(p=>(p.a===a&&p.b===b)||(p.a===b&&p.b===a));
+  const short=s=>s.split('-').slice(0,2).join('-');
+  let h=`<table class="heat"><tr><th></th>${ids.map(i=>`<th class="mono" style="text-transform:none">${esc(short(i))}</th>`).join('')}</tr>`;
+  ids.forEach(a=>{h+=`<tr><th class="mono" style="text-align:left;text-transform:none">${esc(short(a))}</th>`+ids.map(b=>{if(a===b)return '<td class="mute">—</td>';const p=get(a,b)||{};const sj=p.symbol_jaccard??p.footprint_jaccard??0,tc=p.text_cosine??p.instruction_cosine??0;const al=Math.min(.55,tc*1.6+sj);return `<td style="background:rgba(245,158,11,${al.toFixed(2)})">${(+sj).toFixed(2)} / ${(+tc).toFixed(2)}</td>`}).join('')+'</tr>'});
+  $('#heat').innerHTML=h+'</table>';
+}
+async function ci(){
+  try{const r=await fetch(`https://api.github.com/repos/${D.repo}/actions/workflows/factory.yml/runs?per_page=5`);const j=await r.json();const runs=j.workflow_runs||[];
+    if(!runs.length)throw 0;const l=runs[0];const st=l.status!=='completed'?'run':(l.conclusion==='success'?'ok':'bad');
+    $('#ci').innerHTML=`<span class="dot ${st}"></span>factory: ${l.status!=='completed'?'running now':esc(l.conclusion)} · ${new Date(l.updated_at).toLocaleDateString()}`;
+    $('#runs').innerHTML=runs.map(x=>{const s=x.status!=='completed'?'run':(x.conclusion==='success'?'ok':'bad');return `<div><span class="dot ${s}"></span><a href="${x.html_url}" target="_blank" rel="noopener">${esc(x.display_title||x.name)}</a><span class="mute">${esc(x.event)} · ${new Date(x.created_at).toLocaleString()}</span></div>`}).join('');
+  }catch(e){$('#ci').innerHTML='<span class="dot"></span>factory status: see GitHub Actions';$('#runs').innerHTML='<div class="mute">Could not load runs right now. <a href="https://github.com/'+D.repo+'/actions" target="_blank" rel="noopener">Open GitHub Actions →</a></div>'}
+}
+stats();table();show(0,'overview');heat();ci();
+</script>
+</body>
+</html>
